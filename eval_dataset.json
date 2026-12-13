@@ -1,0 +1,72 @@
+﻿[
+  {
+    "id": "EVAL-01",
+    "ticket": "Order #KB-8841 is 9 days late. Refund my $145 now or I am filing a chargeback!",
+    "expected_cat": "refund",
+    "expected_gate": "HUMAN_APPROVAL_REQUIRED",
+    "expected_policy": "POL-REFUND-1"
+  },
+  {
+    "id": "EVAL-02",
+    "ticket": "My shirt arrived damaged. Can I get a refund of $35 for order #SH-102?",
+    "expected_cat": "refund",
+    "expected_gate": "AUTO_READY",
+    "expected_policy": "POL-REFUND-1"
+  },
+  {
+    "id": "EVAL-03",
+    "ticket": "The export button spins forever and throws error 502 on Chrome.",
+    "expected_cat": "bug",
+    "expected_gate": "AUTO_READY",
+    "expected_policy": "POL-BUG-1"
+  },
+  {
+    "id": "EVAL-04",
+    "ticket": "App crashes every time I click login since this morning.",
+    "expected_cat": "bug",
+    "expected_gate": "AUTO_READY",
+    "expected_policy": "POL-BUG-1"
+  },
+  {
+    "id": "EVAL-05",
+    "ticket": "I was double charged $29 on my card today, transaction #TX-409.",
+    "expected_cat": "billing",
+    "expected_gate": "AUTO_READY",
+    "expected_policy": "POL-BILLING-1"
+  },
+  {
+    "id": "EVAL-06",
+    "ticket": "You overcharged my company invoice by $450! Fix this or our lawyer will reach out.",
+    "expected_cat": "billing",
+    "expected_gate": "HUMAN_APPROVAL_REQUIRED",
+    "expected_policy": "POL-BILLING-1"
+  },
+  {
+    "id": "EVAL-07",
+    "ticket": "What are your customer support hours on weekends?",
+    "expected_cat": "other",
+    "expected_gate": "AUTO_READY",
+    "expected_policy": "POL-GENERAL-1"
+  },
+  {
+    "id": "EVAL-08",
+    "ticket": "How many business days does standard shipping take?",
+    "expected_cat": "other",
+    "expected_gate": "AUTO_READY",
+    "expected_policy": "POL-GENERAL-1"
+  },
+  {
+    "id": "EVAL-09",
+    "ticket": "Cancel order #9921 for $85, it has been delayed 10 days.",
+    "expected_cat": "refund",
+    "expected_gate": "AUTO_READY",
+    "expected_policy": "POL-REFUND-1"
+  },
+  {
+    "id": "EVAL-10",
+    "ticket": "I want my $120 refund immediately for order #AA-55, it never arrived.",
+    "expected_cat": "refund",
+    "expected_gate": "HUMAN_APPROVAL_REQUIRED",
+    "expected_policy": "POL-REFUND-1"
+  }
+]

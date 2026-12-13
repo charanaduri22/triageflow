@@ -1,0 +1,22 @@
+﻿[
+  {
+    "id": "POL-REFUND-1",
+    "tags": ["refund", "cancel", "return", "late", "arrived", "money"],
+    "rule": "Orders delayed over 7 days qualify for a full refund. Refunds up to $100 can be auto-approved. Refunds over $100 or mentioning chargebacks require manager approval."
+  },
+  {
+    "id": "POL-BUG-1",
+    "tags": ["bug", "error", "502", "crash", "spins", "broken", "export", "login"],
+    "rule": "For 502 or export timeout errors, apologize, ask the user to clear browser cache or retry in 5 minutes, and log an engineering incident ticket."
+  },
+  {
+    "id": "POL-BILLING-1",
+    "tags": ["billing", "invoice", "charged", "double", "subscription", "card", "payment"],
+    "rule": "Duplicate charges are refunded within 3 business days after verifying the transaction ID. Never ask for full credit card numbers."
+  },
+  {
+    "id": "POL-GENERAL-1",
+    "tags": ["other", "question", "hours", "shipping", "status", "support"],
+    "rule": "Standard support hours are Mon-Fri 9 AM to 6 PM. Standard shipping takes 3-5 business days."
+  }
+]

@@ -1,0 +1,27 @@
+﻿[
+  {
+    "ticket_uid": "MSG-1001",
+    "customer_email": "ananya@example.com",
+    "message": "Hi, my order #TR-551 has been stuck in transit for 11 days. Please cancel and refund $65."
+  },
+  {
+    "ticket_uid": "MSG-1002",
+    "customer_email": "vikram@example.com",
+    "message": "Your payment gateway charged my corporate card $320 three times! Refund immediately or we are contacting our legal team."
+  },
+  {
+    "ticket_uid": "MSG-1003",
+    "customer_email": "neha@example.com",
+    "message": "Whenever I try to export my monthly CSV report, the page crashes with a 502 Bad Gateway error."
+  },
+  {
+    "ticket_uid": "MSG-1004",
+    "customer_email": "rohan@example.com",
+    "message": "Do you offer weekend customer support or is it weekdays only?"
+  },
+  {
+    "ticket_uid": "MSG-1005",
+    "customer_email": "ananya_dup@example.com",
+    "message": "Hi, my order #TR-551 has been stuck in transit for 11 days. Please cancel and refund $65."
+  }
+]
